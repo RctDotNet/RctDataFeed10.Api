@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RctDataFeed10.Api", "RctDataFeed10.Api.csproj", "{A5AEC68C-07F3-6F0E-1A24-3BC82BDC3960}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5AEC68C-07F3-6F0E-1A24-3BC82BDC3960}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5AEC68C-07F3-6F0E-1A24-3BC82BDC3960}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5AEC68C-07F3-6F0E-1A24-3BC82BDC3960}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5AEC68C-07F3-6F0E-1A24-3BC82BDC3960}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {12F37852-A8D3-47DD-B944-B5DD79B7E1C5}
+	EndGlobalSection
+EndGlobal
